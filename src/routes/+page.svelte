@@ -69,7 +69,7 @@
 			</svg>
 		</a>
 		<a
-			href="https://www.linkedin.com/in/mukund-kumar-singh-567383343/"
+			href="https://www.linkedin.com/in/yoxcito"
 			target="_blank"
 			rel="noopener noreferrer"
 			class="flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted transition-all duration-200 hover:text-fg hover:border-fg hover:opacity-100"
